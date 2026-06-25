@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profil Saya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4,#ffd1ff);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.card{
+    width:100%;
+    max-width:850px;
+    background:rgba(255,255,255,0.85);
+    backdrop-filter: blur(12px);
+    border-radius:30px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+.avatar{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    margin:auto;
+    background:linear-gradient(45deg,#ff6b6b,#ffd93d);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:70px;
+    color:white;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1{
+    margin-top:20px;
+    color:#333;
+    font-size:2.5rem;
+}
+
+.tagline{
+    color:#666;
+    margin-top:10px;
+    font-size:1.1rem;
+}
+
+.badge{
+    display:inline-block;
+    margin-top:15px;
+    padding:8px 16px;
+    border-radius:50px;
+    background:#ff6b6b;
+    color:white;
+    font-size:0.9rem;
+    font-weight:600;
+}
+
+.section{
+    margin-top:35px;
+}
+
+.section h2{
+    color:#444;
+    margin-bottom:15px;
+}
+
+.bio{
+    line-height:1.8;
+    color:#555;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+    margin-top:15px;
+}
+
+.info-box{
+    background:white;
+    padding:18px;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.info-box h3{
+    color:#ff6b6b;
+    margin-bottom:8px;
+}
+
+.socials{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:20px;
+}
+
+.socials a{
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:50px;
+    color:white;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.socials a:hover{
+    transform:translateY(-4px);
+}
+
+.ig{ background:#E1306C; }
+.fb{ background:#1877F2; }
+.tw{ background:#111; }
+.wa{ background:#25D366; }
+
+.fun-fact{
+    margin-top:25px;
+    padding:18px;
+    background:#fff7d6;
+    border-radius:18px;
+    color:#6b5500;
+}
+
+footer{
+    margin-top:30px;
+    color:#666;
+    font-size:0.9rem;
+}
+
+.sparkle{
+    font-size:1.3rem;
+    animation: spin 5s linear infinite;
+    display:inline-block;
+}
+
+@keyframes spin{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+
+    <div class="avatar">😎</div>
+
+    <h1>Nama Anda</h1>
+
+    <p class="tagline">
+        Programmer • Peminum Kopi • Ahli Menunda Tugas Profesional
+    </p>
+
+    <span class="badge">
+        <span class="sparkle">✨</span> Manusia Versi Beta 1.0
+    </span>
+
+    <div class="section">
+        <h2>Tentang Saya</h2>
+        <p class="bio">
+            Halo! Saya adalah seseorang yang suka belajar hal baru,
+            menjelajahi internet pada jam yang tidak masuk akal,
+            dan sesekali memperbaiki bug yang ternyata saya buat sendiri.
+            Jika hidup adalah game, saya masih mengumpulkan achievement.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Informasi Singkat</h2>
+
+        <div class="info-grid">
+            <div class="info-box">
+                <h3>📍 Lokasi</h3>
+                <p>Indonesia</p>
+            </div>
+
+            <div class="info-box">
+                <h3>🎂 Umur</h3>
+                <p>Rahasia Negara</p>
+            </div>
+
+            <div class="info-box">
+                <h3>💼 Pekerjaan</h3>
+                <p>Pengubah Kopi Menjadi Kode</p>
+            </div>
+
+            <div class="info-box">
+                <h3>🎮 Hobi</h3>
+                <p>Ngoding, Gaming, Tidur</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Sosial Media</h2>
+
+        <div class="socials">
+            <a href="https://instagram.com/username" class="ig" target="_blank">
+                Instagram
+            </a>
+
+            <a href="https://facebook.com/username" class="fb" target="_blank">
+                Facebook
+            </a>
+
+            <a href="https://twitter.com/username" class="tw" target="_blank">
+                X / Twitter
+            </a>
+
+            <a href="https://wa.me/6281234567890" class="wa" target="_blank">
+                WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <div class="fun-fact">
+        🤣 Fun Fact: Saya pernah menghabiskan 3 jam mencari bug,
+        ternyata masalahnya cuma kurang titik koma.
+    </div>
+
+    <footer>
+        Dibuat dengan ❤️, kopi ☕, dan sedikit kepanikan.
+    </footer>
+
+</div>
+
+</body>
+</html>
